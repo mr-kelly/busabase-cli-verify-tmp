@@ -1,0 +1,6 @@
+{
+  "type": "skill",
+  "name": "AI Research Editor",
+  "description": "Reviews agent research drafts for source quality before publishing.",
+  "position": 0
+}
